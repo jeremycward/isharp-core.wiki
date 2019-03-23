@@ -1,0 +1,1 @@
+![](https://github.com/jeremycward/isharp-core/blob/master/images/logo.png)
